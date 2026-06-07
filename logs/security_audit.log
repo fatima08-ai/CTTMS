@@ -1,0 +1,17 @@
+[2026-06-07 15:33:35.730][INFO] CTTMS System v3.0.0 initialized — all subsystems online
+[2026-06-07 15:33:35.923][INFO] AppCoordinator launched CTTMS desktop UI
+[2026-06-07 15:34:38.780][INFO] CTTMS System v3.0.0 initialized — all subsystems online
+[2026-06-07 15:34:38.941][INFO] AppCoordinator launched CTTMS desktop UI
+[2026-06-07 15:35:01.810][INFO] Simulation START: MITM — Man-in-the-Middle | Severity=7 | By=admin
+[2026-06-07 15:35:01.821][INFO] [MITM — Man-in-the-Middle] ID=MI-890 Severity=7
+[2026-06-07 15:35:01.825][CRITICAL] Simulation END: MITM — Man-in-the-Middle | Breached=true | Health=11% | Severity=7
+[2026-06-07 15:35:01.862][CRITICAL] [2026-06-07 15:35:01.816][THREAT-DETECTED] Severity=7 | MITM BREACH — Network: 10.0.0.0/24
+[2026-06-07 15:35:55.589][INFO] Simulation START: DDoS — Distributed Denial of Service | Severity=5 | By=trainee
+[2026-06-07 15:35:55.595][INFO] [DDoS — Distributed Denial of Service] ID=DD-141 Severity=5
+[2026-06-07 15:35:55.597][WARNING] Simulation END: DDoS — Distributed Denial of Service | Breached=false | Health=68% | Severity=5
+[2026-06-07 15:37:04.879][INFO] Simulation START: SQLi — SQL Injection | Severity=8 | By=analyst
+[2026-06-07 15:37:04.881][INFO] [SQLi — SQL Injection] ID=SQ-642 Severity=8
+[2026-06-07 15:37:04.882][CRITICAL] Simulation END: SQLi — SQL Injection | Breached=true | Health=4% | Severity=8
+[2026-06-07 15:37:04.892][CRITICAL] [2026-06-07 15:37:04.880][THREAT-DETECTED] Severity=8 | SQLi BREACH — Table: users
+[2026-06-07 15:43:44.973][INFO] CTTMS System v3.0.0 initialized — all subsystems online
+[2026-06-07 15:43:45.074][INFO] AppCoordinator launched CTTMS desktop UI
